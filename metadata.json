@@ -1,0 +1,5 @@
+
+{
+  "name": "Power BI Dashboard Viewer",
+  "description": "A React application for visualizing Power BI reports within a dashboard system, featuring a mock login, dashboard selection, and embedded report views."
+}
